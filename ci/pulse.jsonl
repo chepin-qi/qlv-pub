@@ -5669,21 +5669,24 @@
 {"ts": "2026-11-28T20:53:11Z", "kind": "beat.begin", "seg": "secrets-meta"}
 {"ts": "2026-11-28T21:03:11Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-28T21:03:11Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-28T21:13:36Z", "kind": "beat.begin", "seg": "nudge"}
-{"ts": "2026-11-28T21:23:36Z", "ev_n": 4, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-28T21:23:41Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 604.6, "ev_n": 4}
-{"ts": "2026-11-28T21:34:14Z", "kind": "beat.begin", "seg": "pulse"}
-{"ts": "2026-11-28T21:44:24Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-28T21:44:24Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 609.5, "ev_n": 0}
-{"ts": "2026-11-28T21:54:48Z", "kind": "beat.begin", "seg": "orbit"}
-{"ts": "2026-11-28T22:04:48Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-28T22:04:49Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.3, "ev_n": 0}
-{"ts": "2026-11-28T22:15:14Z", "kind": "beat.begin", "seg": "faces8"}
-{"ts": "2026-11-28T22:25:22Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-28T22:25:22Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 607.3, "ev_n": 0}
-{"ts": "2026-11-28T22:35:47Z", "kind": "beat.begin", "seg": "lanesweep"}
-{"ts": "2026-11-28T22:45:47Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-28T22:45:47Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-28T22:56:12Z", "kind": "beat.begin", "seg": "debtengine"}
-{"ts": "2026-11-28T23:06:12Z", "ev_n": 1, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-28T23:06:13Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 601.5, "ev_n": 1}
+{"ts": "2026-11-28T21:03:21Z", "kind": "beat.begin", "seg": "nudge"}
+{"ts": "2026-11-28T21:13:21Z", "ev_n": 4, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T21:13:26Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 604.6, "ev_n": 4}
+{"ts": "2026-11-28T21:23:52Z", "kind": "beat.begin", "seg": "pulse"}
+{"ts": "2026-11-28T21:34:04Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T21:34:04Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 612.0, "ev_n": 0}
+{"ts": "2026-11-28T21:44:33Z", "kind": "beat.begin", "seg": "orbit"}
+{"ts": "2026-11-28T21:54:33Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T21:54:34Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.4, "ev_n": 0}
+{"ts": "2026-11-28T22:04:59Z", "kind": "beat.begin", "seg": "faces8"}
+{"ts": "2026-11-28T22:15:03Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T22:15:03Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 603.9, "ev_n": 0}
+{"ts": "2026-11-28T22:25:34Z", "kind": "beat.begin", "seg": "lanesweep"}
+{"ts": "2026-11-28T22:35:34Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T22:35:34Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-28T22:45:59Z", "kind": "beat.begin", "seg": "debtengine"}
+{"ts": "2026-11-28T22:55:59Z", "ev_n": 1, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T22:56:00Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 601.6, "ev_n": 1}
+{"ts": "2026-11-28T23:06:31Z", "kind": "beat.begin", "seg": "keyhealth"}
+{"ts": "2026-11-28T23:16:31Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T23:16:31Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.3, "ev_n": 0}
