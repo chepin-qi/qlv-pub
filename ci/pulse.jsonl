@@ -5693,3 +5693,6 @@
 {"ts": "2026-11-28T23:37:14Z", "kind": "beat.begin", "seg": "secrets-meta"}
 {"ts": "2026-11-28T23:47:14Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-28T23:47:14Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.3, "ev_n": 0}
+{"ts": "2026-11-28T23:47:26Z", "kind": "beat.begin", "seg": "nudge"}
+{"ts": "2026-11-28T23:57:26Z", "ev_n": 3, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T23:57:29Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 603.9, "ev_n": 3}
