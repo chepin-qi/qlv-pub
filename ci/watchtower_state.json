@@ -36,12 +36,12 @@
       0,
       0,
       0,
-      4,
+      0,
       0
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": 10,
+    "dominant_bin": null,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -88,7 +88,7 @@
     }
   },
   "_probe_err_sig": "d0529ec96f",
-  "seg_cursor": 1891,
+  "seg_cursor": 1892,
   "keydark": {
     "fails": 0,
     "dark": false
@@ -127,19 +127,19 @@
       "n": 27
     },
     "debt-20260912-edge-throttle": {
-      "t": 1795901016.481518,
+      "t": 1795900401.490079,
       "n": 27
     },
     "debt-20260912-orbit-cap01-bypass": {
-      "t": 1795901016.481525,
+      "t": 1795900401.4900856,
       "n": 27
     },
     "debt-20260912-orbit-cap02-lgt": {
-      "t": 1795901016.4815269,
+      "t": 1795900401.4900875,
       "n": 27
     },
     "debt-20260912-orbit-cap03-ring": {
-      "t": 1795901016.4815278,
+      "t": 1795900401.4900885,
       "n": 27
     },
     "debt-20260912-tower-seg9-verify": {

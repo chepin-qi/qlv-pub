@@ -5669,6 +5669,9 @@
 {"ts": "2026-11-28T20:53:11Z", "kind": "beat.begin", "seg": "secrets-meta"}
 {"ts": "2026-11-28T21:03:11Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-28T21:03:11Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-28T21:13:36Z", "kind": "beat.begin", "seg": "nudge"}
-{"ts": "2026-11-28T21:23:36Z", "ev_n": 4, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-28T21:23:41Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 604.6, "ev_n": 4}
+{"ts": "2026-11-28T21:03:21Z", "kind": "beat.begin", "seg": "nudge"}
+{"ts": "2026-11-28T21:13:21Z", "ev_n": 4, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T21:13:26Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 604.6, "ev_n": 4}
+{"ts": "2026-11-28T21:23:52Z", "kind": "beat.begin", "seg": "pulse"}
+{"ts": "2026-11-28T21:34:04Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-28T21:34:04Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 612.0, "ev_n": 0}
