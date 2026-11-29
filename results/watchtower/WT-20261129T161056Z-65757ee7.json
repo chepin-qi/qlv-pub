@@ -1,0 +1,10 @@
+{
+  "ts": "2026-11-29T16:10:55Z",
+  "clock": "VOID",
+  "event": {
+    "kind": "debtengine.seat",
+    "ref": "lanetask:OTP-NS-SAT-20261121-02A.md",
+    "high_value": true
+  },
+  "verdict_error": "HTTP Error 429: Too Many Requests"
+}

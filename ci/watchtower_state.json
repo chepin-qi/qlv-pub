@@ -27,7 +27,7 @@
     "v": "METER-CADENCE-01-cand",
     "w12": [
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -41,7 +41,7 @@
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": null,
+    "dominant_bin": 1,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -88,7 +88,7 @@
     }
   },
   "_probe_err_sig": "d0529ec96f",
-  "seg_cursor": 1951,
+  "seg_cursor": 1952,
   "keydark": {
     "fails": 0,
     "dark": false
@@ -408,11 +408,6 @@
     "OTP-NS-SAT-20261121-02B.md"
   ],
   "debt_queue": [
-    {
-      "id": "lanetask:OTP-NS-SAT-20261121-02A.md",
-      "note": "lane任务件候机答/转派",
-      "si0_solvable": false
-    },
     {
       "id": "lanetask:OTP-NS-SAT-20261121-02B.md",
       "note": "lane任务件候机答/转派",
@@ -1634,9 +1629,14 @@
       "id": "lanetask:NOTICE-HOLO-SURGE-20261122-02-qlv.md",
       "note": "lane任务件候机答/转派",
       "ts": "2026-11-29T13:26:55Z"
+    },
+    {
+      "id": "lanetask:OTP-NS-SAT-20261121-02A.md",
+      "note": "lane任务件候机答/转派",
+      "ts": "2026-11-29T16:10:55Z"
     }
   ],
-  "debt_backlog": 2,
+  "debt_backlog": 1,
   "lane_inbox_count_ci": 46,
   "ucif2_seen": [],
   "fedeye_seen": [
