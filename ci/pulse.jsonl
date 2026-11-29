@@ -5786,12 +5786,12 @@
 {"ts": "2026-11-29T09:00:54Z", "kind": "beat.begin", "seg": "keyhealth"}
 {"ts": "2026-11-29T09:10:54Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T09:10:54Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-29T09:11:06Z", "kind": "beat.begin", "seg": "secrets-meta"}
-{"ts": "2026-11-29T09:21:06Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T09:21:06Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-29T09:31:30Z", "kind": "beat.begin", "seg": "nudge"}
-{"ts": "2026-11-29T09:41:30Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T09:41:30Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 600.0, "ev_n": 0}
-{"ts": "2026-11-29T09:51:53Z", "kind": "beat.begin", "seg": "pulse"}
-{"ts": "2026-11-29T10:02:04Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T10:02:04Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 611.2, "ev_n": 0}
+{"ts": "2026-11-29T09:21:18Z", "kind": "beat.begin", "seg": "secrets-meta"}
+{"ts": "2026-11-29T09:31:18Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T09:31:18Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.3, "ev_n": 0}
+{"ts": "2026-11-29T09:41:42Z", "kind": "beat.begin", "seg": "nudge"}
+{"ts": "2026-11-29T09:51:42Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T09:51:42Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 600.0, "ev_n": 0}
+{"ts": "2026-11-29T10:02:16Z", "kind": "beat.begin", "seg": "pulse"}
+{"ts": "2026-11-29T10:12:26Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T10:12:26Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 610.3, "ev_n": 0}
