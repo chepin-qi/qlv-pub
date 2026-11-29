@@ -1,0 +1,10 @@
+{
+  "ts": "2026-11-29T17:32:56Z",
+  "clock": "VOID",
+  "event": {
+    "kind": "qfa.beat",
+    "ref": "fac23f30",
+    "high_value": true
+  },
+  "verdict_error": "HTTP Error 429: Too Many Requests"
+}
