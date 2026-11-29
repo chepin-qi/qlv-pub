@@ -29,7 +29,7 @@
       0,
       0,
       0,
-      1,
+      0,
       0,
       0,
       0,
@@ -41,7 +41,7 @@
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": 3,
+    "dominant_bin": null,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -88,7 +88,7 @@
     }
   },
   "_probe_err_sig": "d0529ec96f",
-  "seg_cursor": 1960,
+  "seg_cursor": 1961,
   "keydark": {
     "fails": 0,
     "dark": false
@@ -1632,7 +1632,7 @@
     {
       "id": "lanetask:OTP-NS-SAT-20261121-02B.md",
       "note": "lane任务件候机答/转派",
-      "ts": "2026-11-29T18:54:52Z"
+      "ts": "2026-11-29T18:44:39Z"
     }
   ],
   "debt_backlog": 0,
