@@ -5771,6 +5771,9 @@
 {"ts": "2026-11-29T07:28:36Z", "kind": "beat.begin", "seg": "pulse"}
 {"ts": "2026-11-29T07:38:47Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T07:38:47Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 611.1, "ev_n": 0}
-{"ts": "2026-11-29T07:49:18Z", "kind": "beat.begin", "seg": "orbit"}
-{"ts": "2026-11-29T07:59:18Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T07:59:18Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T07:39:01Z", "kind": "beat.begin", "seg": "orbit"}
+{"ts": "2026-11-29T07:49:01Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T07:49:02Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.5, "ev_n": 0}
+{"ts": "2026-11-29T07:59:30Z", "kind": "beat.begin", "seg": "faces8"}
+{"ts": "2026-11-29T08:09:35Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T08:09:35Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 604.6, "ev_n": 0}
