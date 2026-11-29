@@ -5885,3 +5885,6 @@
 {"ts": "2026-11-29T19:25:44Z", "kind": "beat.begin", "seg": "secrets-meta"}
 {"ts": "2026-11-29T19:35:44Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T19:35:44Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T19:35:55Z", "kind": "beat.begin", "seg": "nudge"}
+{"ts": "2026-11-29T19:45:55Z", "ev_n": 4, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T19:46:00Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 605.4, "ev_n": 4}
