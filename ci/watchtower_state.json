@@ -33,15 +33,15 @@
       0,
       0,
       0,
-      1,
       0,
       0,
       0,
-      0
+      0,
+      1
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": 7,
+    "dominant_bin": 11,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -1633,7 +1633,7 @@
     {
       "id": "lanetask:NOTICE-MBCLOUD-LVLU-01-20261031T0118Z.md",
       "note": "lane任务件候机答/转派",
-      "ts": "2026-11-29T06:16:35Z"
+      "ts": "2026-11-29T06:26:47Z"
     }
   ],
   "debt_backlog": 5,
