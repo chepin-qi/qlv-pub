@@ -5798,3 +5798,6 @@
 {"ts": "2026-11-29T10:12:39Z", "kind": "beat.begin", "seg": "orbit"}
 {"ts": "2026-11-29T10:22:39Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T10:22:40Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.5, "ev_n": 0}
+{"ts": "2026-11-29T10:22:52Z", "kind": "beat.begin", "seg": "faces8"}
+{"ts": "2026-11-29T10:32:59Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T10:32:59Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 607.4, "ev_n": 0}
