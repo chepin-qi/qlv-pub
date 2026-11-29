@@ -5813,12 +5813,12 @@
 {"ts": "2026-11-29T11:34:22Z", "kind": "beat.begin", "seg": "secrets-meta"}
 {"ts": "2026-11-29T11:44:22Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T11:44:22Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.3, "ev_n": 0}
-{"ts": "2026-11-29T11:44:34Z", "kind": "beat.begin", "seg": "nudge"}
-{"ts": "2026-11-29T11:54:34Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T11:54:34Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 600.0, "ev_n": 0}
-{"ts": "2026-11-29T12:04:55Z", "kind": "beat.begin", "seg": "pulse"}
-{"ts": "2026-11-29T12:15:03Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T12:15:03Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 608.5, "ev_n": 0}
-{"ts": "2026-11-29T12:25:41Z", "kind": "beat.begin", "seg": "orbit"}
-{"ts": "2026-11-29T12:35:41Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T12:35:41Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T11:54:43Z", "kind": "beat.begin", "seg": "nudge"}
+{"ts": "2026-11-29T12:04:43Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T12:04:43Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 600.0, "ev_n": 0}
+{"ts": "2026-11-29T12:15:17Z", "kind": "beat.begin", "seg": "pulse"}
+{"ts": "2026-11-29T12:25:29Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T12:25:29Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 612.5, "ev_n": 0}
+{"ts": "2026-11-29T12:35:55Z", "kind": "beat.begin", "seg": "orbit"}
+{"ts": "2026-11-29T12:45:55Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T12:45:56Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.4, "ev_n": 0}
