@@ -5801,12 +5801,12 @@
 {"ts": "2026-11-29T10:22:52Z", "kind": "beat.begin", "seg": "faces8"}
 {"ts": "2026-11-29T10:32:59Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T10:32:59Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 607.4, "ev_n": 0}
-{"ts": "2026-11-29T10:33:10Z", "kind": "beat.begin", "seg": "lanesweep"}
-{"ts": "2026-11-29T10:43:10Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T10:43:10Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.3, "ev_n": 0}
-{"ts": "2026-11-29T10:53:32Z", "kind": "beat.begin", "seg": "debtengine"}
-{"ts": "2026-11-29T11:03:32Z", "ev_n": 1, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T11:03:34Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 602.0, "ev_n": 1}
-{"ts": "2026-11-29T11:14:00Z", "kind": "beat.begin", "seg": "keyhealth"}
-{"ts": "2026-11-29T11:24:00Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T11:24:00Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T10:43:21Z", "kind": "beat.begin", "seg": "lanesweep"}
+{"ts": "2026-11-29T10:53:21Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T10:53:21Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T11:03:46Z", "kind": "beat.begin", "seg": "debtengine"}
+{"ts": "2026-11-29T11:13:46Z", "ev_n": 1, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T11:13:48Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 601.3, "ev_n": 1}
+{"ts": "2026-11-29T11:24:10Z", "kind": "beat.begin", "seg": "keyhealth"}
+{"ts": "2026-11-29T11:34:10Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T11:34:10Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
