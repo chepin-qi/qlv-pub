@@ -36,12 +36,12 @@
       0,
       0,
       0,
-      1,
+      0,
       0
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": 10,
+    "dominant_bin": null,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -88,7 +88,7 @@
     }
   },
   "_probe_err_sig": "d0529ec96f",
-  "seg_cursor": 1912,
+  "seg_cursor": 1913,
   "keydark": {
     "fails": 0,
     "dark": false
@@ -1633,7 +1633,7 @@
     {
       "id": "lanesweep:ANS-SISIGN22715-SIALIGN22717-qfa-20261009T091446Z.md",
       "note": "lane件>24h未理升己",
-      "ts": "2026-11-29T04:13:37Z"
+      "ts": "2026-11-29T04:03:25Z"
     }
   ],
   "debt_backlog": 6,
