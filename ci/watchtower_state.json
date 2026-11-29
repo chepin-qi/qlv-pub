@@ -37,11 +37,11 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": null,
+    "dominant_bin": 11,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -88,7 +88,7 @@
     }
   },
   "_probe_err_sig": "d0529ec96f",
-  "seg_cursor": 1927,
+  "seg_cursor": 1928,
   "keydark": {
     "fails": 0,
     "dark": false
@@ -408,11 +408,6 @@
     "OTP-NS-SAT-20261121-02B.md"
   ],
   "debt_queue": [
-    {
-      "id": "lanesweep:NOTICE-NORTHSTAR-QFA-02-qfa-20261010T200627Z.md",
-      "note": "lane件>24h未理升己",
-      "si0_solvable": false
-    },
     {
       "id": "lanetask:NOTICE-TIANYAN-FREETIER-DEAD-LVLU-01-20261007T0416Z.md",
       "note": "lane任务件候机答/转派",
@@ -1634,9 +1629,14 @@
       "id": "lanetask:NOTICE-MBCLOUD-LVLU-01-20261031T0118Z.md",
       "note": "lane任务件候机答/转派",
       "ts": "2026-11-29T06:26:47Z"
+    },
+    {
+      "id": "lanesweep:NOTICE-NORTHSTAR-QFA-02-qfa-20261010T200627Z.md",
+      "note": "lane件>24h未理升己",
+      "ts": "2026-11-29T08:50:27Z"
     }
   ],
-  "debt_backlog": 5,
+  "debt_backlog": 4,
   "lane_inbox_count_ci": 46,
   "ucif2_seen": [],
   "fedeye_seen": [
