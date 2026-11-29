@@ -5870,15 +5870,15 @@
 {"ts": "2026-11-29T17:43:27Z", "kind": "beat.begin", "seg": "orbit"}
 {"ts": "2026-11-29T17:53:27Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T17:53:27Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.4, "ev_n": 0}
-{"ts": "2026-11-29T17:53:40Z", "kind": "beat.begin", "seg": "faces8"}
-{"ts": "2026-11-29T18:03:44Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T18:03:44Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 604.0, "ev_n": 0}
-{"ts": "2026-11-29T18:14:10Z", "kind": "beat.begin", "seg": "lanesweep"}
-{"ts": "2026-11-29T18:24:11Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T18:24:11Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.5, "ev_n": 0}
-{"ts": "2026-11-29T18:34:39Z", "kind": "beat.begin", "seg": "debtengine"}
-{"ts": "2026-11-29T18:44:39Z", "ev_n": 1, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T18:44:40Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 601.1, "ev_n": 1}
-{"ts": "2026-11-29T18:55:04Z", "kind": "beat.begin", "seg": "keyhealth"}
-{"ts": "2026-11-29T19:05:04Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T19:05:04Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.3, "ev_n": 0}
+{"ts": "2026-11-29T18:03:54Z", "kind": "beat.begin", "seg": "faces8"}
+{"ts": "2026-11-29T18:13:57Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T18:13:57Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 603.5, "ev_n": 0}
+{"ts": "2026-11-29T18:24:24Z", "kind": "beat.begin", "seg": "lanesweep"}
+{"ts": "2026-11-29T18:34:24Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T18:34:24Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.3, "ev_n": 0}
+{"ts": "2026-11-29T18:44:52Z", "kind": "beat.begin", "seg": "debtengine"}
+{"ts": "2026-11-29T18:54:52Z", "ev_n": 1, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T18:54:53Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 601.3, "ev_n": 1}
+{"ts": "2026-11-29T19:05:22Z", "kind": "beat.begin", "seg": "keyhealth"}
+{"ts": "2026-11-29T19:15:23Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T19:15:23Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
