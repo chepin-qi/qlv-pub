@@ -5903,12 +5903,12 @@
 {"ts": "2026-11-29T20:47:58Z", "kind": "beat.begin", "seg": "debtengine"}
 {"ts": "2026-11-29T20:57:58Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T20:57:58Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 600.0, "ev_n": 0}
-{"ts": "2026-11-29T20:58:09Z", "kind": "beat.begin", "seg": "keyhealth"}
-{"ts": "2026-11-29T21:08:09Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T21:08:09Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-29T21:18:37Z", "kind": "beat.begin", "seg": "secrets-meta"}
-{"ts": "2026-11-29T21:28:37Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T21:28:37Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-29T21:39:06Z", "kind": "beat.begin", "seg": "nudge"}
-{"ts": "2026-11-29T21:49:06Z", "ev_n": 4, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T21:49:11Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 604.4, "ev_n": 4}
+{"ts": "2026-11-29T21:08:20Z", "kind": "beat.begin", "seg": "keyhealth"}
+{"ts": "2026-11-29T21:18:20Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T21:18:20Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T21:28:48Z", "kind": "beat.begin", "seg": "secrets-meta"}
+{"ts": "2026-11-29T21:38:48Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T21:38:48Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T21:49:22Z", "kind": "beat.begin", "seg": "nudge"}
+{"ts": "2026-11-29T21:59:22Z", "ev_n": 4, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T21:59:27Z", "kind": "beat.end", "seg": "nudge", "elapsed_s": 604.8, "ev_n": 4}
