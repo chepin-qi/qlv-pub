@@ -60,7 +60,7 @@
     "date": "2026-11-29",
     "beacon_comments": 0
   },
-  "qgl_head": "ca6ff28f1648531bdaea41b29c98e0788ce4609d",
+  "qgl_head": "3714a0137433c0d166ab9eb6933ab04a45149c54",
   "_probe_err": {
     "ci-inbox/commits": {
       "n": 1,
@@ -88,7 +88,7 @@
     }
   },
   "_probe_err_sig": "d0529ec96f",
-  "seg_cursor": 1909,
+  "seg_cursor": 1910,
   "keydark": {
     "fails": 0,
     "dark": false
