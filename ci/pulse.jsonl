@@ -5783,3 +5783,6 @@
 {"ts": "2026-11-29T08:50:41Z", "kind": "beat.begin", "seg": "debtengine"}
 {"ts": "2026-11-29T09:00:41Z", "ev_n": 1, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T09:00:42Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 601.0, "ev_n": 1}
+{"ts": "2026-11-29T09:00:54Z", "kind": "beat.begin", "seg": "keyhealth"}
+{"ts": "2026-11-29T09:10:54Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T09:10:54Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
