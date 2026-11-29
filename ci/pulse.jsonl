@@ -5903,6 +5903,6 @@
 {"ts": "2026-11-29T20:47:58Z", "kind": "beat.begin", "seg": "debtengine"}
 {"ts": "2026-11-29T20:57:58Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-29T20:57:58Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 600.0, "ev_n": 0}
-{"ts": "2026-11-29T20:58:09Z", "kind": "beat.begin", "seg": "keyhealth"}
-{"ts": "2026-11-29T21:08:09Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-29T21:08:09Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-29T21:08:20Z", "kind": "beat.begin", "seg": "keyhealth"}
+{"ts": "2026-11-29T21:18:20Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-29T21:18:20Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
