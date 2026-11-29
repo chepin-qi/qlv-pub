@@ -1,0 +1,10 @@
+{
+  "ts": "2026-11-29T01:19:24Z",
+  "clock": "VOID",
+  "event": {
+    "kind": "debtengine.seat",
+    "ref": "lanetask:NOTICE-TIANYAN-MESH2-LOST-LVLU-01-20261005T1020Z.md",
+    "high_value": true
+  },
+  "verdict_error": "HTTP Error 429: Too Many Requests"
+}
