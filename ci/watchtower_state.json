@@ -28,20 +28,20 @@
     "w12": [
       0,
       0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": 2,
+    "dominant_bin": 10,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -1633,7 +1633,7 @@
     {
       "id": "lanesweep:ANS-SISIGN22715-SIALIGN22717-qfa-20261009T091446Z.md",
       "note": "lane件>24h未理升己",
-      "ts": "2026-11-29T04:03:25Z"
+      "ts": "2026-11-29T04:13:37Z"
     }
   ],
   "debt_backlog": 6,

@@ -1,0 +1,10 @@
+{
+  "ts": "2026-11-29T04:13:37Z",
+  "clock": "VOID",
+  "event": {
+    "kind": "debtengine.seat",
+    "ref": "lanesweep:ANS-SISIGN22715-SIALIGN22717-qfa-20261009T091446Z.md",
+    "high_value": true
+  },
+  "verdict_error": "HTTP Error 429: Too Many Requests"
+}
