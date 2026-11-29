@@ -1,0 +1,10 @@
+{
+  "ts": "2026-11-29T09:00:41Z",
+  "clock": "VOID",
+  "event": {
+    "kind": "debtengine.seat",
+    "ref": "lanesweep:NOTICE-NORTHSTAR-QFA-02-qfa-20261010T200627Z.md",
+    "high_value": true
+  },
+  "verdict_error": "HTTP Error 429: Too Many Requests"
+}

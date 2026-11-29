@@ -36,12 +36,12 @@
       0,
       0,
       0,
-      0,
-      1
+      1,
+      0
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": 11,
+    "dominant_bin": 10,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -1633,7 +1633,7 @@
     {
       "id": "lanesweep:NOTICE-NORTHSTAR-QFA-02-qfa-20261010T200627Z.md",
       "note": "lane件>24h未理升己",
-      "ts": "2026-11-29T08:50:27Z"
+      "ts": "2026-11-29T09:00:41Z"
     }
   ],
   "debt_backlog": 4,
