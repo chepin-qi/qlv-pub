@@ -27,21 +27,21 @@
     "v": "METER-CADENCE-01-cand",
     "w12": [
       0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       1,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0
     ],
     "sigma": 1.0,
     "lock": null,
-    "dominant_bin": 1,
+    "dominant_bin": 10,
     "C_streak": 0,
     "verdict": "进行式"
   },
@@ -1633,7 +1633,7 @@
     {
       "id": "lanetask:NOTICE-HOLO-SURGE-20261122-02-qlv.md",
       "note": "lane任务件候机答/转派",
-      "ts": "2026-11-29T13:26:55Z"
+      "ts": "2026-11-29T13:37:08Z"
     }
   ],
   "debt_backlog": 2,
