@@ -5945,3 +5945,6 @@
 {"ts": "2026-11-30T00:54:04Z", "kind": "beat.begin", "seg": "faces8"}
 {"ts": "2026-11-30T01:04:08Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-30T01:04:08Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 603.9, "ev_n": 0}
+{"ts": "2026-11-30T01:04:19Z", "kind": "beat.begin", "seg": "lanesweep"}
+{"ts": "2026-11-30T01:14:19Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T01:14:19Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.3, "ev_n": 0}
