@@ -5963,18 +5963,21 @@
 {"ts": "2026-11-30T02:57:08Z", "kind": "beat.begin", "seg": "pulse"}
 {"ts": "2026-11-30T03:07:18Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-30T03:07:18Z", "kind": "beat.end", "seg": "pulse", "elapsed_s": 609.6, "ev_n": 0}
-{"ts": "2026-11-30T03:17:40Z", "kind": "beat.begin", "seg": "orbit"}
-{"ts": "2026-11-30T03:27:40Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-30T03:27:40Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-30T03:38:13Z", "kind": "beat.begin", "seg": "faces8"}
-{"ts": "2026-11-30T03:48:18Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-30T03:48:18Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 604.6, "ev_n": 0}
-{"ts": "2026-11-30T03:58:40Z", "kind": "beat.begin", "seg": "lanesweep"}
-{"ts": "2026-11-30T04:08:41Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-30T04:08:41Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.2, "ev_n": 0}
-{"ts": "2026-11-30T04:19:05Z", "kind": "beat.begin", "seg": "debtengine"}
-{"ts": "2026-11-30T04:29:05Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-30T04:29:05Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 600.0, "ev_n": 0}
-{"ts": "2026-11-30T04:39:36Z", "kind": "beat.begin", "seg": "keyhealth"}
-{"ts": "2026-11-30T04:49:36Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-30T04:49:36Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-30T03:07:30Z", "kind": "beat.begin", "seg": "orbit"}
+{"ts": "2026-11-30T03:17:30Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T03:17:30Z", "kind": "beat.end", "seg": "orbit", "elapsed_s": 600.3, "ev_n": 0}
+{"ts": "2026-11-30T03:27:51Z", "kind": "beat.begin", "seg": "faces8"}
+{"ts": "2026-11-30T03:37:55Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T03:37:55Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 603.7, "ev_n": 0}
+{"ts": "2026-11-30T03:48:30Z", "kind": "beat.begin", "seg": "lanesweep"}
+{"ts": "2026-11-30T03:58:30Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T03:58:30Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-30T04:08:53Z", "kind": "beat.begin", "seg": "debtengine"}
+{"ts": "2026-11-30T04:18:53Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T04:18:53Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 600.0, "ev_n": 0}
+{"ts": "2026-11-30T04:29:23Z", "kind": "beat.begin", "seg": "keyhealth"}
+{"ts": "2026-11-30T04:39:23Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T04:39:23Z", "kind": "beat.end", "seg": "keyhealth", "elapsed_s": 600.2, "ev_n": 0}
+{"ts": "2026-11-30T04:49:54Z", "kind": "beat.begin", "seg": "secrets-meta"}
+{"ts": "2026-11-30T04:59:54Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T04:59:54Z", "kind": "beat.end", "seg": "secrets-meta", "elapsed_s": 600.3, "ev_n": 0}
