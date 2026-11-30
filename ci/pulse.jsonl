@@ -5945,9 +5945,9 @@
 {"ts": "2026-11-30T00:54:04Z", "kind": "beat.begin", "seg": "faces8"}
 {"ts": "2026-11-30T01:04:08Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
 {"ts": "2026-11-30T01:04:08Z", "kind": "beat.end", "seg": "faces8", "elapsed_s": 603.9, "ev_n": 0}
-{"ts": "2026-11-30T01:04:19Z", "kind": "beat.begin", "seg": "lanesweep"}
-{"ts": "2026-11-30T01:14:19Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-30T01:14:19Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.3, "ev_n": 0}
-{"ts": "2026-11-30T01:24:50Z", "kind": "beat.begin", "seg": "debtengine"}
-{"ts": "2026-11-30T01:34:50Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
-{"ts": "2026-11-30T01:34:50Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 600.0, "ev_n": 0}
+{"ts": "2026-11-30T01:14:37Z", "kind": "beat.begin", "seg": "lanesweep"}
+{"ts": "2026-11-30T01:24:38Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T01:24:38Z", "kind": "beat.end", "seg": "lanesweep", "elapsed_s": 600.4, "ev_n": 0}
+{"ts": "2026-11-30T01:35:07Z", "kind": "beat.begin", "seg": "debtengine"}
+{"ts": "2026-11-30T01:45:07Z", "ev_n": 0, "probe_err_faces": [], "fedeye_seen": 209, "keydark": false, "key_via": "QI_PAT"}
+{"ts": "2026-11-30T01:45:07Z", "kind": "beat.end", "seg": "debtengine", "elapsed_s": 600.0, "ev_n": 0}
